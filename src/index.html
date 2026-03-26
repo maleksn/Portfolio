@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Malek Portfolio</title>
+  <link rel="stylesheet" href="../src/scss/main.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="body">
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <header class="header">
+    <div class="header__logo">Malek Web Developer</div>
+    <nav class="header__nav" aria-label="Main Navigation">
+      <ul class="header__list">
+        <li class="header__item"><a href="#skills" class="header__link">Skills</a></li>
+        <li class="header__item"><a href="#latest-projects" class="header__link">Projects</a></li>
+        <li class="header__item"><a href="#resume" class="header__link">Resume</a></li>
+        <li class="header__item"><a href="#contact" class="header__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="bio" class="bio">
+      <img src="img/img3.jpg" alt="Malek - Computer Science Student" class="bio__image">
+      <div class="bio__content">
+        <h1 class="bio__title">Hi, I'm Malek</h1>
+        <p class="bio__text">A Computer Science student passionate about software engineering, competitive programming,
+          and hardware architecture. I love turning complex problems into efficient, elegant solutions.</p>
+        <div class="bio__actions">
+          <button class="btn btn--primary" aria-label="View Projects">View Projects</button>
+          <button class="btn btn--secondary" aria-label="Contact Me">Contact Me</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="latest-projects" class="latest-projects">
+      <h2 class="latest-projects__title">Latest Projects</h2>
+      <div class="latest-projects__grid">
+
+        <article class="project-card">
+          <img src="img/img2.jpg" alt="Programming Screen" class="project-card__image">
+          <h3 class="project-card__title">Front-End Web App</h3>
+          <p class="project-card__text">A responsive and accessible web application built with modern technologies,
+            focusing on clean architecture and seamless user experience.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/img1.jpg" alt="PC Hardware" class="project-card__image">
+          <h3 class="project-card__title">Algorithmic Solutions</h3>
+          <p class="project-card__text">A comprehensive repository of highly optimized solutions for complex algorithmic
+            challenges from various competitive programming platforms.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="img/img1.jpg" alt="Hardware Project Preview" class="project-card__image">
+          <h3 class="project-card__title">Embedded Smart System</h3>
+          <p class="project-card__text">A hardware project utilizing microcontrollers and custom circuits to automate
+            tasks, demonstrating the bridge between low-level code and physical components.</p>
+        </article>
+
+      </div>
+
+      <div class="latest-projects__footer-action">
+        <button class="btn btn--primary" aria-label="View all projects">View All Projects</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">Made By Eng. Malek Abu Snaineh - 2026 </p>
+  </footer>
+</body>
+
+</html>

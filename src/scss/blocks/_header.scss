@@ -1,0 +1,40 @@
+@use '../utils/variables' as u;
+@use '../utils/mixins' as m;
+
+.header {
+    position: sticky;
+    top: -30px;
+    padding: 50px 30px 20px 30px;
+
+    z-index: 20;
+    background-color: #1a3f6f;
+    backdrop-filter: blur(5px);
+    color: u.$text-light;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &__logo {
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    &__list {
+        display: flex;
+        gap: 20px;
+
+        @include m.respond-to(u.$breakpoint-mobile) {
+            gap: 10px;
+        }
+    }
+
+    &__link {
+        transition: color 0.3s ease;
+
+        &:hover,
+        &:focus {
+            color: #a0aec0;
+            text-decoration: underline;
+        }
+    }
+}

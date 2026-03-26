@@ -1,0 +1,33 @@
+@use '../utils/variables' as u;
+
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 4px;
+    transition: 0.3s;
+
+
+    &:focus {
+        outline: 2px solid u.$text-dark;
+    }
+
+    &--primary {
+        background-color: u.$primary-color;
+        color: u.$text-light;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    &--secondary {
+        background-color: u.$secondary-color;
+        color: u.$text-light;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}

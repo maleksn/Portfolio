@@ -1,0 +1,38 @@
+@use '../utils/variables' as u;
+@use '../base/resets';
+
+body {
+    font-family: u.$font-main;
+    color: u.$text-dark;
+    background-color: u.$background-light;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    /*Hidden on top*/
+    left: 0;
+    background-color: #1a365d;
+    color: #ffffff;
+    padding: 8px 16px;
+    z-index: 1001;
+    transition: top 0.3s ease;
+
+    &:focus {
+        top: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none;
+        animation: none;
+    }
+}
